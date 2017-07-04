@@ -20,4 +20,5 @@ This is a student project to send a solar telescope to high altitude on a balloo
 We have 2 of the team members bringing some of the actual equipment and software that will be used in the hope of getting some testing done and generally just showing everyone what the project is all about.
 
 ### (3) VR Data Visualization
-We'll also have access to a couple of Oculus Rift DK2 development kits, we're hoping to try and 
+We'll also have access to a couple of Oculus Rift DK2 development kits, we're hoping to try and use these to try and visualize some of our data.
+We know [ParaView](https://blog.kitware.com/taking-paraview-into-virtual-reality/) has this option, and YT have worked on VR, so we hope to see if we can get any of this working and ideally build on it.
