@@ -16,4 +16,8 @@ Some examples are:
 7. Star Chart
 
 ### (2) [SunbYte](http://sunbyte.group.shef.ac.uk/) - The Solar Telescope Project
-This is a student project to send a solar telescope to high altitude on a balloon. It's a great project covering everything from astrophysics to engineering and even outreach. We have 2 of the team members bringing some of the actual equipment and software in the hope of getting some testing done and generally just showing everyone what the project is all about.
+This is a student project to send a solar telescope to high altitude on a balloon. Based in Sheffield and with contributes across the country it's a great project covering everything from astrophysics to engineering and even outreach.
+We have 2 of the team members bringing some of the actual equipment and software that will be used in the hope of getting some testing done and generally just showing everyone what the project is all about.
+
+### (3) VR Data Visualization
+We'll also have access to a couple of Oculus Rift DK2 development kits, we're hoping to try and 
