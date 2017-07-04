@@ -1,0 +1,19 @@
+# Welcome to the NAM 2017 Hackday wiki!
+
+This page is just a place we can put some project ideas down to give you a sample of what will be on offer.
+
+## Project Ideas
+
+### (1) VR Review
+We have 2 VR headsets and 2 Microsoft Hololens AR headsets, we're going to take a look at some of the space-themed options and hopefully make some reviews.
+Some examples are:
+1. Universe Sandbox
+2. Apollo 11 VR
+3. Spacetours VR
+4. Mars
+5. Titans of Space 2.0
+6. Space, VR!
+7. Star Chart
+
+### (2) [SunbYte](http://sunbyte.group.shef.ac.uk/) - The Solar Telescope Project
+This is a student project to send a solar telescope to high altitude on a balloon. It's a great project covering everything from astrophysics to engineering and even outreach. We have 2 of the team members bringing some of the actual equipment and software in the hope of getting some testing done and generally just showing everyone what the project is all about.
