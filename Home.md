@@ -14,6 +14,7 @@ Some examples are:
 5. [Titans of Space 2.0](http://titansofspacevr.com/tos20.php)
 6. [Space, VR!](http://store.steampowered.com/app/496080/Space_VR/)
 7. [Star Chart](http://store.steampowered.com/app/460580/Star_Chart/)
+8. [Buzz Aldrin: Cycling Pathways to Mars](http://store.steampowered.com/app/608000/Buzz_Aldrin_Cycling_Pathways_to_Mars/)
 
 ### (2) [SunbYte](http://sunbyte.group.shef.ac.uk/) - The Solar Telescope Project
 This is a student project to send a solar telescope to high altitude on a balloon. Based in Sheffield and with contributes across the country it's a great project covering everything from astrophysics to engineering and even outreach.
